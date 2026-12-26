@@ -1,0 +1,1021 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Игровая комната «Радуга» — детские праздники в Челябинске</title>
+    <meta
+        name="description"
+        content="Игровая комната «Радуга» в Челябинске. Детские дни рождения под ключ, игровая площадка и свободное посещение по предварительной записи."
+    >
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet"
+    >
+
+    <style>
+        :root {
+            --pink: #e72c91;
+            --yellow: #ffc900;
+            --purple: #5834c9;
+            --magenta: #c83ed7;
+            --orange: #ff8248;
+
+            --ink: #292438;
+            --muted: #777383;
+            --bg: #fffaf1;
+            --white: #ffffff;
+
+            --container: 1240px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Nunito", sans-serif;
+            color: var(--ink);
+            background: var(--bg);
+            overflow-x: hidden;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button,
+        a {
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .container {
+            width: min(var(--container), calc(100% - 64px));
+            margin: 0 auto;
+        }
+
+        /* HEADER */
+
+        .header {
+            position: relative;
+            z-index: 10;
+            border-bottom: 1px solid rgba(41, 36, 56, 0.08);
+            background: rgba(255, 250, 241, 0.94);
+        }
+
+        .header-inner {
+            min-height: 88px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 30px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-shrink: 0;
+        }
+
+        .brand img {
+            display: block;
+            width: 76px;
+            height: 76px;
+            object-fit: contain;
+        }
+
+        .brand-name {
+            font-size: 23px;
+            font-weight: 900;
+            line-height: 1;
+            letter-spacing: -0.8px;
+        }
+
+        .brand-caption {
+            margin-top: 6px;
+            color: var(--muted);
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .nav a {
+            font-size: 14px;
+            font-weight: 800;
+            transition: color 0.2s ease;
+        }
+
+        .nav a:hover {
+            color: var(--pink);
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 22px;
+        }
+
+        .header-phone {
+            white-space: nowrap;
+            font-size: 15px;
+            font-weight: 900;
+        }
+
+        .button {
+            min-height: 52px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 0 25px;
+            border: none;
+            border-radius: 50px;
+            font-family: inherit;
+            font-size: 14px;
+            font-weight: 900;
+            cursor: pointer;
+            transition:
+                transform 0.2s ease,
+                box-shadow 0.2s ease,
+                background 0.2s ease;
+        }
+
+        .button:hover {
+            transform: translateY(-3px);
+        }
+
+        .button-primary {
+            color: var(--white);
+            background: var(--pink);
+            box-shadow: 0 8px 20px rgba(231, 44, 145, 0.16);
+        }
+
+        .button-primary:hover {
+            background: #d51c80;
+            box-shadow: 0 12px 25px rgba(231, 44, 145, 0.23);
+        }
+
+        .button-secondary {
+            color: var(--ink);
+            background: var(--white);
+            border: 1px solid rgba(41, 36, 56, 0.14);
+        }
+
+        /* HERO */
+
+        .hero {
+            position: relative;
+            min-height: 740px;
+            padding: 65px 0 35px;
+            isolation: isolate;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            z-index: -1;
+            width: 480px;
+            height: 480px;
+            left: -300px;
+            bottom: -180px;
+            border-radius: 50%;
+            background: rgba(255, 201, 0, 0.12);
+            filter: blur(2px);
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            z-index: -1;
+            width: 370px;
+            height: 370px;
+            top: 50px;
+            right: -230px;
+            border-radius: 50%;
+            background: rgba(200, 62, 215, 0.09);
+            filter: blur(4px);
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 0.95fr;
+            align-items: center;
+            gap: 50px;
+            min-height: 540px;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            padding: 15px 0;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            margin-bottom: 26px;
+            padding: 10px 16px;
+            border-radius: 50px;
+            background: #fff0d4;
+            color: #87600a;
+            font-size: 12px;
+            font-weight: 900;
+            letter-spacing: 0.6px;
+        }
+
+        .eyebrow-dot {
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            background: var(--yellow);
+        }
+
+        h1 {
+            max-width: 650px;
+            font-size: clamp(52px, 5.4vw, 76px);
+            line-height: 0.99;
+            font-weight: 900;
+            letter-spacing: -3.5px;
+        }
+
+        h1 .pink {
+            color: var(--pink);
+        }
+
+        h1 .purple {
+            color: var(--purple);
+        }
+
+        .hero-description {
+            max-width: 550px;
+            margin-top: 25px;
+            color: var(--muted);
+            font-size: 17px;
+            line-height: 1.75;
+            font-weight: 600;
+        }
+
+        .hero-facts {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 25px;
+        }
+
+        .fact {
+            padding: 10px 15px;
+            border: 1px solid rgba(41, 36, 56, 0.1);
+            border-radius: 50px;
+            background: rgba(255, 255, 255, 0.75);
+            font-size: 12px;
+            font-weight: 800;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 13px;
+            margin-top: 30px;
+        }
+
+        /* LOGO COMPOSITION */
+
+        .hero-visual {
+            position: relative;
+            min-height: 510px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .rainbow-circle {
+            position: absolute;
+            width: min(440px, 90%);
+            aspect-ratio: 1;
+            border: 2px solid rgba(88, 52, 201, 0.12);
+            border-radius: 50%;
+            background:
+                radial-gradient(
+                    circle,
+                    rgba(255, 255, 255, 0.95) 0 48%,
+                    rgba(255, 201, 0, 0.08) 49% 62%,
+                    rgba(231, 44, 145, 0.07) 63% 74%,
+                    transparent 75%
+                );
+            box-shadow:
+                0 0 0 20px rgba(255, 201, 0, 0.045),
+                0 0 0 44px rgba(200, 62, 215, 0.035);
+        }
+
+        .logo-card {
+            position: relative;
+            z-index: 2;
+            width: min(350px, 75%);
+            aspect-ratio: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            border-radius: 50%;
+            background: #fff;
+            box-shadow:
+                0 22px 65px rgba(62, 43, 100, 0.10),
+                inset 0 0 0 1px rgba(41, 36, 56, 0.04);
+        }
+
+        .logo-card img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            mix-blend-mode: multiply;
+        }
+
+        .decor {
+            position: absolute;
+            z-index: 3;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            font-weight: 900;
+            user-select: none;
+        }
+
+        .decor-star {
+            top: 65px;
+            right: 12%;
+            width: 66px;
+            height: 66px;
+            color: #fff;
+            background: var(--yellow);
+            font-size: 31px;
+            transform: rotate(12deg);
+        }
+
+        .decor-flower {
+            left: 3%;
+            bottom: 80px;
+            width: 58px;
+            height: 58px;
+            color: #fff;
+            background: var(--pink);
+            font-size: 27px;
+            transform: rotate(-15deg);
+        }
+
+        .decor-dot {
+            top: 115px;
+            left: 13%;
+            width: 20px;
+            height: 20px;
+            background: var(--purple);
+            opacity: 0.7;
+        }
+
+        .visual-label {
+            position: absolute;
+            z-index: 4;
+            right: 0;
+            bottom: 75px;
+            max-width: 220px;
+            padding: 17px 22px;
+            border-radius: 18px;
+            background: var(--white);
+            box-shadow: 0 12px 35px rgba(41, 36, 56, 0.09);
+            font-size: 13px;
+            font-weight: 900;
+            line-height: 1.5;
+            transform: rotate(-3deg);
+        }
+
+        .visual-label span {
+            color: var(--pink);
+        }
+
+        /* INFORMATION STRIP */
+
+        .info-strip {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            padding: 25px 0 10px;
+            border-top: 1px solid rgba(41, 36, 56, 0.1);
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+        }
+
+        .info-icon {
+            width: 43px;
+            height: 43px;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 14px;
+            background: #fff0d4;
+            font-size: 20px;
+        }
+
+        .info-text {
+            font-size: 13px;
+            font-weight: 800;
+            line-height: 1.45;
+        }
+
+        .info-text small {
+            display: block;
+            margin-top: 3px;
+            color: var(--muted);
+            font-size: 11px;
+            font-weight: 600;
+        }
+
+        /* RESPONSIVE LAYOUT */
+
+        @media (max-width: 1100px) {
+            .container {
+                width: min(var(--container), calc(100% - 48px));
+            }
+
+            .header-inner {
+                gap: 18px;
+            }
+
+            .nav {
+                gap: 18px;
+            }
+
+            .header-actions {
+                gap: 14px;
+            }
+
+            .hero-grid {
+                gap: 28px;
+            }
+
+            h1 {
+                font-size: clamp(46px, 5.5vw, 64px);
+            }
+
+            .visual-label {
+                right: 0;
+            }
+        }
+
+        /* Планшеты: шапка компактная, контент без тесной двухколоночной сетки */
+        @media (max-width: 900px) {
+            .header-inner {
+                min-height: 76px;
+            }
+
+            .nav {
+                display: none;
+            }
+
+            .hero {
+                min-height: 0;
+                padding: 46px 0 30px;
+            }
+
+            .hero-grid {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 18px;
+                min-height: 0;
+            }
+
+            .hero-content {
+                max-width: 720px;
+                padding: 0;
+            }
+
+            h1 {
+                max-width: 720px;
+                font-size: clamp(48px, 7vw, 66px);
+            }
+
+            .hero-description {
+                max-width: 650px;
+            }
+
+            .hero-visual {
+                min-height: 390px;
+                margin: 0 auto;
+                width: min(100%, 560px);
+            }
+
+            .rainbow-circle {
+                width: min(390px, 76vw);
+            }
+
+            .logo-card {
+                width: min(310px, 62vw);
+            }
+
+            .info-strip {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 18px;
+            }
+        }
+
+        /* Телефоны */
+        @media (max-width: 680px) {
+            .container {
+                width: calc(100% - 36px);
+            }
+
+            .header-inner {
+                min-height: 68px;
+                gap: 10px;
+            }
+
+            .brand {
+                min-width: 0;
+                gap: 8px;
+            }
+
+            .brand img {
+                width: 46px;
+                height: 46px;
+                flex: 0 0 46px;
+            }
+
+            .brand-name {
+                font-size: 18px;
+                letter-spacing: -0.5px;
+            }
+
+            .brand-caption {
+                margin-top: 4px;
+                font-size: 8px;
+                letter-spacing: 0.35px;
+                white-space: nowrap;
+            }
+
+            .header-phone {
+                display: none;
+            }
+
+            .header-actions {
+                flex: 0 0 auto;
+                gap: 0;
+            }
+
+            .header-actions .button {
+                min-height: 40px;
+                padding: 0 14px;
+                font-size: 11px;
+                white-space: nowrap;
+            }
+
+            .hero {
+                min-height: 0;
+                padding: 30px 0 24px;
+            }
+
+            /* На мобильных убираем крупные фоновые круги, чтобы они не мешали контенту. */
+            .hero::before,
+            .hero::after,
+            .rainbow-circle,
+            .decor-dot {
+                display: none;
+            }
+
+            .hero-grid {
+                display: flex;
+                flex-direction: column;
+                align-items: stretch;
+                gap: 12px;
+                min-height: 0;
+            }
+
+            .hero-content {
+                width: 100%;
+                max-width: none;
+                padding: 0;
+            }
+
+            .eyebrow {
+                max-width: 100%;
+                margin-bottom: 18px;
+                padding: 8px 12px;
+                font-size: 9px;
+                letter-spacing: 0.35px;
+            }
+
+            .eyebrow-dot {
+                width: 7px;
+                height: 7px;
+                flex: 0 0 7px;
+            }
+
+            h1 {
+                max-width: 100%;
+                font-size: clamp(38px, 10.2vw, 54px);
+                line-height: 1.04;
+                letter-spacing: -2px;
+                overflow-wrap: normal;
+            }
+
+            .hero-description {
+                max-width: none;
+                margin-top: 16px;
+                font-size: 14px;
+                line-height: 1.6;
+            }
+
+            .hero-facts {
+                display: grid;
+                grid-template-columns: minmax(0, 1fr);
+                gap: 8px;
+                margin-top: 16px;
+            }
+
+            .fact {
+                width: fit-content;
+                max-width: 100%;
+                padding: 8px 12px;
+                font-size: 11px;
+                line-height: 1.35;
+            }
+
+            .hero-buttons {
+                display: grid;
+                grid-template-columns: minmax(0, 1fr);
+                gap: 9px;
+                margin-top: 20px;
+            }
+
+            .hero-buttons .button {
+                width: 100%;
+                min-height: 48px;
+                padding: 0 16px;
+                font-size: 12px;
+            }
+
+            .hero-visual {
+                width: 100%;
+                min-height: 0;
+                margin: 14px auto 0;
+                padding: 12px 0 46px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+
+            .logo-card {
+                width: min(260px, 76vw);
+                max-width: 100%;
+                border-radius: 50%;
+            }
+
+            .decor-star,
+            .decor-flower {
+                width: 42px;
+                height: 42px;
+                font-size: 19px;
+            }
+
+            .decor-star {
+                top: 8px;
+                right: 8%;
+            }
+
+            .decor-flower {
+                left: 7%;
+                bottom: 38px;
+            }
+
+            .visual-label {
+                right: 0;
+                bottom: 0;
+                max-width: 190px;
+                padding: 10px 13px;
+                border-radius: 14px;
+                font-size: 10px;
+                line-height: 1.4;
+                transform: none;
+            }
+
+            .info-strip {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 13px;
+                padding: 19px 0 4px;
+            }
+
+            .info-item {
+                min-width: 0;
+                gap: 11px;
+            }
+
+            .info-icon {
+                width: 38px;
+                height: 38px;
+                flex: 0 0 38px;
+                border-radius: 12px;
+                font-size: 18px;
+            }
+
+            .info-text {
+                min-width: 0;
+                font-size: 12px;
+            }
+
+            .info-text small {
+                font-size: 10px;
+                line-height: 1.4;
+            }
+
+            footer .container {
+                padding: 18px 0 !important;
+                font-size: 11px !important;
+                gap: 9px !important;
+            }
+        }
+
+        /* Узкие смартфоны */
+        @media (max-width: 380px) {
+            .container {
+                width: calc(100% - 28px);
+            }
+
+            .brand img {
+                width: 40px;
+                height: 40px;
+                flex-basis: 40px;
+            }
+
+            .brand-name {
+                font-size: 16px;
+            }
+
+            .brand-caption {
+                font-size: 7px;
+                letter-spacing: 0.2px;
+            }
+
+            .header-actions .button {
+                min-height: 38px;
+                padding: 0 11px;
+                font-size: 10px;
+            }
+
+            h1 {
+                font-size: clamp(35px, 10vw, 40px);
+                letter-spacing: -1.7px;
+            }
+
+            .hero-description {
+                font-size: 13px;
+            }
+
+            .logo-card {
+                width: min(230px, 72vw);
+            }
+
+            .decor-star,
+            .decor-flower {
+                width: 36px;
+                height: 36px;
+                font-size: 16px;
+            }
+
+            .visual-label {
+                max-width: 165px;
+                font-size: 9px;
+            }
+        }
+
+        @media (max-width: 340px) {
+            .container {
+                width: calc(100% - 24px);
+            }
+
+            .brand-caption {
+                display: none;
+            }
+
+            .header-inner {
+                min-height: 62px;
+            }
+
+            .eyebrow {
+                font-size: 8px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header-inner">
+
+            <a href="#" class="brand" aria-label="Игровая комната Радуга">
+                <img src="logo.jpg" alt="Логотип игровой комнаты Радуга">
+
+                <div>
+                    <div class="brand-name">Радуга</div>
+                    <div class="brand-caption">Игровая комната · Челябинск</div>
+                </div>
+            </a>
+
+            <nav class="nav" aria-label="Основная навигация">
+                <a href="#about">О нас</a>
+                <a href="#features">Возможности</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+
+            <div class="header-actions">
+                <a class="header-phone" href="tel:+79925107290">
+                    +7 (992) 510-72-90
+                </a>
+
+                <a
+                    class="button button-primary"
+                    href="https://vk.ru/raduga_174"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Записаться ↗
+                </a>
+            </div>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <section class="hero" id="about">
+            <div class="container">
+
+                <div class="hero-grid">
+
+                    <div class="hero-content">
+
+                        <div class="eyebrow">
+                            <span class="eyebrow-dot"></span>
+                            ИГРОВАЯ КОМНАТА · ЧЕЛЯБИНСК
+                        </div>
+
+                        <h1>
+                            Место для
+                            <span class="pink">весёлых</span>
+                            игр и
+                            <span class="purple">ярких</span>
+                            праздников!
+                        </h1>
+
+                        <p class="hero-description">
+                            Игровая комната «Радуга» — пространство для
+                            детских приключений, весёлых встреч и
+                            незабываемых дней рождения.
+                            Празднуйте вместе с нами!
+                        </p>
+
+                        <div class="hero-facts">
+                            <div class="fact">🎈 Детские праздники под ключ</div>
+                            <div class="fact">🌈 Игровая площадка 0+</div>
+                            <div class="fact">🎉 Проверенные аниматоры</div>
+                        </div>
+
+                        <div class="hero-buttons">
+                            <a
+                                class="button button-primary"
+                                href="https://vk.ru/raduga_174"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                Организовать праздник ↗
+                            </a>
+
+                            <a
+                                class="button button-secondary"
+                                href="tel:+79925107290"
+                            >
+                                Позвонить нам
+                            </a>
+                        </div>
+
+                    </div>
+
+
+                    <div class="hero-visual" aria-label="Логотип игровой комнаты Радуга">
+
+                        <div class="rainbow-circle"></div>
+
+                        <div class="decor decor-dot"></div>
+                        <div class="decor decor-star">✳</div>
+                        <div class="decor decor-flower">✿</div>
+
+                        <div class="logo-card">
+                            <img
+                                src="logo.jpg"
+                                alt="Радуга — игровая комната"
+                            >
+                        </div>
+
+                        <div class="visual-label">
+                            Играй. Радуйся.
+                            <span>Создавай воспоминания!</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="info-strip" id="features">
+
+                    <div class="info-item">
+                        <div class="info-icon">🎂</div>
+                        <div class="info-text">
+                            Детские дни рождения
+                            <small>Организация праздников под ключ</small>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">🧸</div>
+                        <div class="info-text">
+                            Игровая комната 0+
+                            <small>Свободное посещение по записи</small>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">⏰</div>
+                        <div class="info-text">
+                            Каждый день с 10:00 до 21:00
+                            <small>Праздники по предварительной записи</small>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <footer id="contacts">
+        <div class="container" style="
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            padding: 22px 0;
+            border-top: 1px solid rgba(41, 36, 56, 0.1);
+            color: var(--muted);
+            font-size: 13px;
+            font-weight: 700;
+        ">
+            <span>Игровая комната «Радуга» · Челябинск</span>
+
+            <span>ул. Б. Хмельницкого, д. 13</span>
+
+            <a href="tel:+79925107290">
+                +7 (992) 510-72-90
+            </a>
+        </div>
+    </footer>
+
+</body>
+</html>
